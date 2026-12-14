@@ -1,0 +1,12 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Check Website') {
+            steps {
+                sh 'ls'
+                echo 'Website files checked'
+            }
+        }
+    }
+}
